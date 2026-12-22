@@ -284,7 +284,7 @@ Format example:
 			"label": "digit_input",
 			"alias": "tag_digit_input",
 			"answer": [
-				"50"
+				50
 			],
 			"otherAnswer": [],
 			"answerLabel": [],
@@ -534,7 +534,7 @@ Format example:
 			"label": "tag_digit_slide",
 			"alias": "digit_slide",
 			"answer": [
-				"70"
+				70
 			],
 			"otherAnswer": [],
 			"answerLabel": [],
@@ -548,7 +548,7 @@ Format example:
 			"label": "tag_rating_bar",
 			"alias": "rating_bar",
 			"answer": [
-				"3"
+				3
 			],
 			"otherAnswer": [],
 			"answerLabel": [],
@@ -564,7 +564,7 @@ Format example:
 			"label": "tag_nps",
 			"alias": "nps",
 			"answer": [
-				"8"
+				8
 			],
 			"otherAnswer": [],
 			"answerLabel": [],
