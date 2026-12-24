@@ -283,7 +283,7 @@ SurveyCake 提供一個 Webhook Answer Preview 的測試工具，利用 `自訂�
       "label": "digit_input",
       "alias": "tag_digit_input",
       "answer": [
-        "50"
+        50
       ],
       "otherAnswer": [],
       "answerLabel": [],
@@ -533,7 +533,7 @@ SurveyCake 提供一個 Webhook Answer Preview 的測試工具，利用 `自訂�
       "label": "tag_digit_slide",
       "alias": "digit_slide",
       "answer": [
-        "70"
+        70
       ],
       "otherAnswer": [],
       "answerLabel": [],
@@ -547,7 +547,7 @@ SurveyCake 提供一個 Webhook Answer Preview 的測試工具，利用 `自訂�
       "label": "tag_rating_bar",
       "alias": "rating_bar",
       "answer": [
-        "3"
+        3
       ],
       "otherAnswer": [],
       "answerLabel": [],
@@ -563,7 +563,7 @@ SurveyCake 提供一個 Webhook Answer Preview 的測試工具，利用 `自訂�
       "label": "tag_nps",
       "alias": "nps",
       "answer": [
-        "8"
+        8
       ],
       "otherAnswer": [],
       "answerLabel": [],
